@@ -1,0 +1,6 @@
+{
+  "name": "Lawal AI System - Studio & Strategist",
+  "description": "An interactive studio portfolio and real-time AI strategist that scopes custom MVPs, estimates timelines, and captures client leads for Lawal AI System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
